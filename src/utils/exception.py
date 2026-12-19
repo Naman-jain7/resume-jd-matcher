@@ -21,7 +21,7 @@ class AppException(Exception):
         self.status_code = status_code
         self.payload = payload or {}
 
-        APP_LOGGER.error(f"[{self.error_code}] {self.message} | Payload: {self.payload}",exc_info=True,)
+        APP_LOGGER.error("Service error category=%s", self.error_code)
 
     def to_dict(self) -> Dict[str, Any]:
         """Serializes the error for API responses."""
