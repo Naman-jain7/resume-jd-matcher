@@ -3,6 +3,8 @@ __pycache__/
 .venv/
 logs/
 
+graphify-out/
+
 outputs/
 personal/
 .env
